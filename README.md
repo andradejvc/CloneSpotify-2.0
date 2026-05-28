@@ -21,7 +21,7 @@ git clone https://github.com/andradejvc/CloneSpotify-2.0
 2. Navegue até o diretório do projeto:
 
 ```bash
-cd CloneSpotify
+cd CloneSpotify-2.0/
 ```
 
 3. Instale as dependências:
